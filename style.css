@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  animation: bgMove 20s infinite alternate;
+}
+
+@keyframes bgMove {
+  0% {background-position: 0 0;}
+  100% {background-position: 100% 100%;}
+}
+
+.login-container {
+  background: rgba(0,0,0,0.4);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #0ff;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+
+.login-container input {
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.login-container button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #ff0057, #fffd44);
+  color: black;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  box-shadow: 0 0 15px 5px #0ff;
+  transform: scale(1.1);
+}
+
+.main-content {
+  text-align: center;
+  padding: 30px;
+  animation: fadeIn 1.5s ease;
+}
+
+.glow-button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  background-size: 400% 400%;
+  color: white;
+  animation: glow 3s ease infinite, pulse 2s ease-in-out infinite;
+  cursor: pointer;
+}
+
+@keyframes glow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+#resultBox {
+  margin-top: 20px;
+  font-size: 22px;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #0ff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}

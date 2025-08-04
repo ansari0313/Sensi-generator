@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MR ANSARI FF - AI Sensi Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="showWelcome()">
+  <div class="login-container" id="loginBox">
+    <h1>MR ANSARI FF</h1>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="validateLogin()">Enter</button>
+  </div>
+
+  <div class="main-content" id="mainContent" style="display:none;">
+    <h2>Welcome to MR ANSARI FF's AI Sensi Generator</h2>
+    <button class="glow-button" onclick="generateSensi()">Generate Sensitivity</button>
+    <div id="resultBox">
+      <h3>Your Sensitivity Settings:</h3>
+      <p id="sensiResult">---</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
